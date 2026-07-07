@@ -55,7 +55,7 @@ Prezados(as),
 
 #v(10pt)
 
-Gostaria de me candidatar à oportunidade de *Especialista de Dados*.
+Gostaria de me candidatar à oportunidade de *Product Owner*.
 
 Ao longo da minha carreira, construí uma trajetória pouco convencional que hoje considero meu maior diferencial. Iniciei atuando em pesquisa e desenvolvimento de software em um projeto conjunto entre Petrobras, UNESP e USP, evoluí para Ciência de Dados no Grupo Fleury, onde desenvolvi soluções analíticas para inteligência comercial, e atualmente atuo como Product Manager, liderando produtos digitais voltados para automação, plataformas e eficiência operacional.
 
