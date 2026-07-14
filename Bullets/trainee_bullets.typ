@@ -1,6 +1,6 @@
 #let position = (
-  pt: ("Trainee – Logística & Operações de Fábrica (MAR/2025 – DEZ/2025)"),
-  en: ("Trainee – Logistics & Factory Operations (MAR/2025 – DEC/2025)")
+  pt: ("Trainee – Logística & Operações de Fábrica (JAN/2025 – DEZ/2025)"),
+  en: ("Trainee – Logistics & Factory Operations (JAN/2025 – DEC/2025)")
 )
 
 #let bigtech = (

@@ -210,13 +210,18 @@
   bullet_item[#bullet]
 }
 
-
 // --- Formação ---
 
 #import "../Formação/formacao.typ": formation
 
 #section_title[#t(section_headlines.education)]
 
-#for item in formation {
-  edu_item(item.sym)[#item.text]
-}
+// Localiza cada entrada no idioma do perfil
+#let fd = t(formation.degree)
+#edu_item(fd.sym)[#fd.text]
+
+#let fr = t(formation.research)
+#edu_item(fr.sym)[#fr.text]
+
+#let fe = t(formation.english)
+#edu_item(fe.sym)[#fe.text]
