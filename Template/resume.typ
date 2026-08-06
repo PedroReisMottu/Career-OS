@@ -106,12 +106,13 @@
 #import "../Bullets/summary.typ": summary
 
 #v(12pt)
+#let selected_summary = summary.at(profile.job_type)
 #align(center)[
-  #text(size: 12pt, weight: "bold")[#t(summary.headline_title)]
+  #text(size: 12pt, weight: "bold")[#t(selected_summary.headline_title)]
   
   #v(2pt)
   #text(size: 11pt, style: "italic", fill: rgb("#333333"))[
-    #t(summary.headline_subtitle)
+    #t(selected_summary.headline_subtitle)
   ]
 ]
 
@@ -121,7 +122,8 @@
 
 #section_title[#t(section_headlines.resume)]
 
-#let summary_items_local = t(summary_items)
+#let selected_summary_items = summary_items.at(profile.job_type)
+#let summary_items_local = t(selected_summary_items)
 #for item in summary_items_local {
   summary_item[#item]
 }

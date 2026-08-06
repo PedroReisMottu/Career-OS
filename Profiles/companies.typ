@@ -2,11 +2,11 @@
     mottu: (
         pt: (
             name: "Mottu", 
-            period: "(JAN/2025 – Atual)"
+            period: "(JAN/2025 – JUL/2026)"
         ),
         en: (
             name: "Mottu", 
-            period: "(JAN/2025 – Present)"
+            period: "(JAN/2025 – JUL/2026)"
         ),
     ),
     fleury: (

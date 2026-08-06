@@ -1,0 +1,1 @@
+Formata pra mim certinho para ficar adequado a estrutura e arquitetura .typ que usei

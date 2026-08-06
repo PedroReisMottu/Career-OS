@@ -1,6 +1,6 @@
 #let position = (
-  pt: ("Product Manager – Multas (JAN/2026 – ATUAL)"),
-  en: ("Product Manager – Tickets (JAN/2026 – PRESENT)")
+  pt: ("Product Manager – Multas (JAN/2026 – JUL/2026)"),
+  en: ("Product Manager – Tickets (JAN/2026 – JUL/2026)")
 )
 
 #let bigtech = (
@@ -20,10 +20,10 @@
 
 #let scaleup = (
   pt: (
-    "Responsável pelas métricas de desempenho de produto e operacionais de um sistema de conformidade regulatória, aumentando o sucesso da execução de 94% para 99% e reduzindo vazamentos financeiros em ~R$ 500k/mês.",
+    "Liderei o desenvolvimento de produtos digitais, APIs e plataformas da operação regulatória da Mottu, automatizando a gestão de multas de trânsito, identificação de condutores e integrações com mais de 630 órgãos públicos no Brasil e no México.",
+    "Liderei iniciativas de discovery e evolução de produto, definindo prioridades, requisitos e experimentos em conjunto com Engenharia, Operações e stakeholders de negócio.",
+    "Defini e acompanhei métricas de produto e operacionais para direcionar decisões de roadmap, aumentando o sucesso da execução de 94% para 99% e reduzindo vazamentos financeiros em ~R$500 mil/mês.",
     "Liderança da expansão da plataforma de multas de trânsito no México, recuperando ~4M MXN em receita anteriormente perdida através do desenvolvimento rápido de MVPs e redesign de processos.",
-    "Assumi responsabilidade pelo processo de indicação de multas de trânsito, redesenhando a execução operacional e o acompanhamento de KPIs para eliminar gargalos no fim da semana e melhorar a previsibilidade financeira.",
-    "Otimização dos funis de conformidade e documentação, aumentando a adoção de licenças digitais de 75% para 90% e reduzindo a documentação inválida/expirada de 5% para <2%."
   ),
   en: (
     "Owned product and operational performance metrics for a regulatory compliance system, increasing execution success from 94% to 99% and reducing financial leakage by ~R$500K/month.",
@@ -50,9 +50,16 @@
 
 #let other = (
   pt: (
-    "Liderança de equipe multidisciplinar de operação e tecnologia, conduzindo a gestão de produtos e processos relacionados à mitigação de riscos financeiros de multas de trânsito no aluguel de motos.",
-    "Gestão de operação com exposição superior a R$ 8 milhões mensais, utilizando tecnologia, dados e automação para mitigar aproximadamente 99% dos riscos operacionais.",
-    "Definição de indicadores estratégicos, acompanhamento de KPIs, priorização de melhorias sistêmicas e evolução contínua de plataforma robusta de gestão de multas, garantindo escalabilidade e eficiência operacional.",
+    "Responsável pelas métricas de desempenho de produto e operacionais de um sistema de conformidade regulatória, aumentando o sucesso da execução de 94% para 99% e reduzindo vazamentos financeiros em ~R$ 500k/mês.",
+    "Liderança da expansão da plataforma de multas de trânsito no México, recuperando ~4M MXN em receita anteriormente perdida através do desenvolvimento rápido de MVPs e redesign de processos.",
+    "",
+    "Otimização dos funis de conformidade e documentação, aumentando a adoção de licenças digitais de 75% para 90% e reduzindo a documentação inválida/expirada de 5% para <2%."
   ),
-  en: ()
+  en: (
+    "Built and scaled Mottu's regulatory technology platform, leading products responsible for traffic fine management, driver identification, identity validation and international regulatory operations across Brazil and Mexico.",
+    "Owned the full product lifecycle—from discovery and roadmap prioritization to technical design, delivery and production monitoring—working closely with Engineering, Operations, Legal and Finance.",
+    "Led products responsible for mitigating over R$8M in monthly regulatory exposure, processing 35,000+ traffic fines per month while achieving the company's highest historical driver identification rate (99.1%).",
+    "Defined product strategy, KPIs and roadmap for core platform capabilities, balancing technical improvements, operational scalability and business priorities across multiple stakeholders.",
+    "Leveraged SQL, Python, BigQuery, APIs and AI to build technical MVPs, validate hypotheses, support engineering decisions and accelerate product discovery."
+  ),
 )

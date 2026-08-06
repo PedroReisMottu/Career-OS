@@ -19,8 +19,8 @@
 
 #let scaleup = (
   pt: (
-    "Assumi a propriedade do portfólio de expedição e licenciamento, automatizando processos manuais e melhorando SLA de expedição de motos de ~65% para acima de 90% em um negócio de ciclo logístico crítico.",
-    "Criei a plataforma de licenciamento de motocicletas que centralizou status regulatório, pagamentos e fluxo de etapas, reduzindo retrabalho e aumentando o controle operacional em uma operação com múltiplos parceiros externos.",
+    "Liderei o desenvolvimento 0→1 da plataforma de despacho logístico da Mottu, transformando uma operação totalmente manual, responsável por conectar a fábrica de Manaus a mais de 160 filiais em todo o Brasil, em um produto de software escalável.",
+    "Assumi a propriedade do portfólio de expedição e licenciamento melhorando SLA de expedição de ~65% para acima de 90% em uma solução capaz de suportar o despacho anual de aproximadamente 100 mil motocicletas/ano",
     "Implementei dashboards e métricas para SLAs, gargalos e custo por motocicleta, permitindo análise financeira que sustentou uma mudança de faturamento e uma economia projetada de cerca de R$ 20 milhões/ano.",
   ),
   en: (
@@ -48,10 +48,10 @@
 
 #let other = (
   pt: (
-    "Propriedade de produto e operação para expedição e licenciamento de motocicletas, transformando um processo dependente de planilhas em um sistema interno documentado e automatizado.",
-    "Desenvolvi APIs e dashboards para conectar planejamento, faturamento fiscal, transporte e licenciamento, reduzindo erros e aumentando a rastreabilidade em uma operação de alto volume.",
-    "Gerenciei métricas críticas como SLA de entrega, tempo de ciclo e custo por motocicleta em uma operação de 100.000 unidades/ano, sustentando decisões de melhoria contínua.",
-    "Coordenador com operações, fábrica, planejamento e parceiros externos para entregar uma solução integrada que padronizou processos e aumentou a confiabilidade operacional."
+    "Liderança da construção 0→1 da plataforma interna de logística da Mottu, substituindo uma operação baseada em planilhas por um sistema responsável pela expedição anual de aproximadamente 100 mil motocicletas para mais de 160 filiais.",
+    "Condução do discovery, mapeamento de processos e definição da arquitetura funcional do produto, trabalhando em conjunto com Operações, Fábrica, Planejamento e parceiros externos para transformar necessidades de negócio em soluções escaláveis.",
+    "Desenvolvimento da estratégia de integração entre planejamento logístico, faturamento, transporte e licenciamento através de APIs, mensageria, BigQuery e ERP, aumentando rastreabilidade e eficiência operacional.",
+    "Definição de indicadores, SLAs e dashboards para acompanhamento da operação, suportando decisões orientadas por dados e evolução contínua da plataforma.",
   ),
   en: (
     "Owned product and operations for motorcycle expedition and licensing, converting a spreadsheet-driven process into a documented, automated internal system.",
